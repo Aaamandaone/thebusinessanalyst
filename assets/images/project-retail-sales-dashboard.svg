@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Illustrative executive sales dashboard</title>
+  <desc id="d">Illustrative dashboard with KPI cards, a monthly sales trend, sales share by loyalty tier with Bronze at 46.9 percent, and return rates with Apparel at 28.6 percent and Electronics at 20 percent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1a33"/><stop offset="1" stop-color="#10264a"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".45"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- window chrome -->
+  <rect x="0" y="0" width="800" height="34" fill="#0a1529"/>
+  <circle cx="20" cy="17" r="5" fill="#ff5f57"/><circle cx="38" cy="17" r="5" fill="#febc2e"/><circle cx="56" cy="17" r="5" fill="#28c840"/>
+  <text x="400" y="22" fill="#8ea3c4" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">2024_Sales_Executive_Dashboard.xlsx</text>
+  <!-- header -->
+  <text x="28" y="66" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">2024 Sales Performance — Executive Summary</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#9fb3d1">
+    <rect x="560" y="50" width="62" height="22" rx="4" fill="#173058"/><text x="591" y="65" text-anchor="middle">Region ▾</text>
+    <rect x="628" y="50" width="70" height="22" rx="4" fill="#173058"/><text x="663" y="65" text-anchor="middle">Category ▾</text>
+    <rect x="704" y="50" width="68" height="22" rx="4" fill="#173058"/><text x="738" y="65" text-anchor="middle">Tier ▾</text>
+  </g>
+  <!-- KPI cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="28" y="88" width="176" height="70" rx="8" fill="#132a50"/>
+    <text x="42" y="110" fill="#8ea3c4" font-size="11">Net Sales</text>
+    <rect x="42" y="122" width="110" height="16" rx="3" fill="#24497f"/>
+    <rect x="42" y="144" width="60" height="5" rx="2" fill="#2dd4bf"/>
+    <rect x="216" y="88" width="176" height="70" rx="8" fill="#132a50"/>
+    <text x="230" y="110" fill="#8ea3c4" font-size="11">Gross Margin %</text>
+    <rect x="230" y="122" width="80" height="16" rx="3" fill="#24497f"/>
+    <rect x="230" y="144" width="90" height="5" rx="2" fill="#2dd4bf"/>
+    <rect x="404" y="88" width="176" height="70" rx="8" fill="#132a50"/>
+    <text x="418" y="110" fill="#8ea3c4" font-size="11">Top category GM%</text>
+    <text x="418" y="138" fill="#ffffff" font-size="22" font-weight="700">21.5%</text>
+    <text x="490" y="138" fill="#5eead4" font-size="11">Apparel</text>
+    <rect x="592" y="88" width="180" height="70" rx="8" fill="#132a50"/>
+    <text x="606" y="110" fill="#8ea3c4" font-size="11">Bronze tier share</text>
+    <text x="606" y="138" fill="#ffffff" font-size="22" font-weight="700">46.9%</text>
+    <text x="680" y="138" fill="#5eead4" font-size="11">of sales</text>
+  </g>
+  <!-- trend chart -->
+  <rect x="28" y="170" width="460" height="190" rx="8" fill="#132a50"/>
+  <text x="42" y="192" fill="#dbe6f7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Monthly Net Sales Trend</text>
+  <g stroke="#1f3d6b" stroke-width="1"><line x1="42" y1="230" x2="474" y2="230"/><line x1="42" y1="270" x2="474" y2="270"/><line x1="42" y1="310" x2="474" y2="310"/><line x1="42" y1="345" x2="474" y2="345"/></g>
+  <path d="M42 300 L81 288 L120 296 L159 270 L198 276 L237 252 L276 262 L315 240 L354 248 L393 226 L432 236 L474 214 L474 345 L42 345Z" fill="url(#area)"/>
+  <path d="M42 300 L81 288 L120 296 L159 270 L198 276 L237 252 L276 262 L315 240 L354 248 L393 226 L432 236 L474 214" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+  <path d="M42 318 L81 312 L120 320 L159 304 L198 308 L237 296 L276 300 L315 290 L354 294 L393 282 L432 286 L474 274" fill="none" stroke="#7c9cff" stroke-width="2" stroke-dasharray="5 4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#8ea3c4"><text x="300" y="192">— Non-discounted</text><text x="390" y="192" fill="#a8bcff">- - Discounted</text></g>
+  <!-- donut -->
+  <rect x="500" y="170" width="272" height="190" rx="8" fill="#132a50"/>
+  <text x="514" y="192" fill="#dbe6f7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Sales by Loyalty Tier</text>
+  <g transform="translate(580 280)" fill="none" stroke-width="22">
+    <circle r="52" stroke="#1f3d6b"/>
+    <circle r="52" stroke="#2dd4bf" stroke-dasharray="153.2 173.5" transform="rotate(-90)"/>
+    <circle r="52" stroke="#7c9cff" stroke-dasharray="70 256.7" stroke-dashoffset="-153.2" transform="rotate(-90)"/>
+    <circle r="52" stroke="#f4b860" stroke-dasharray="58 268.7" stroke-dashoffset="-223.2" transform="rotate(-90)"/>
+    <circle r="52" stroke="#e879a6" stroke-dasharray="45.5 281.2" stroke-dashoffset="-281.2" transform="rotate(-90)"/>
+  </g>
+  <text x="580" y="285" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">46.9%</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#dbe6f7">
+    <rect x="660" y="236" width="10" height="10" rx="2" fill="#2dd4bf"/><text x="676" y="245">Bronze</text>
+    <rect x="660" y="258" width="10" height="10" rx="2" fill="#7c9cff"/><text x="676" y="267">Silver</text>
+    <rect x="660" y="280" width="10" height="10" rx="2" fill="#f4b860"/><text x="676" y="289">Gold</text>
+    <rect x="660" y="302" width="10" height="10" rx="2" fill="#e879a6"/><text x="676" y="311">Platinum</text>
+  </g>
+  <!-- return rate bars -->
+  <rect x="28" y="372" width="744" height="108" rx="8" fill="#132a50"/>
+  <text x="42" y="394" fill="#dbe6f7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Return Rate by Category</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#dbe6f7">
+    <text x="42" y="420">Apparel</text><rect x="130" y="410" width="400" height="13" rx="3" fill="#e879a6"/><text x="538" y="421" font-weight="700">28.6%</text>
+    <text x="42" y="444">Electronics</text><rect x="130" y="434" width="280" height="13" rx="3" fill="#f4b860"/><text x="418" y="445" font-weight="700">20%</text>
+    <text x="42" y="468">Other</text><rect x="130" y="458" width="120" height="13" rx="3" fill="#24497f"/>
+  </g>
+  <text x="760" y="472" fill="#5f7aa3" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="end">Illustrative preview based on reported findings</text>
+</svg>
