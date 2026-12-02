@@ -69,5 +69,4 @@
     <text x="42" y="444">Electronics</text><rect x="130" y="434" width="280" height="13" rx="3" fill="#f4b860"/><text x="418" y="445" font-weight="700">20%</text>
     <text x="42" y="468">Other</text><rect x="130" y="458" width="120" height="13" rx="3" fill="#24497f"/>
   </g>
-  <text x="760" y="472" fill="#5f7aa3" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="end">Illustrative preview based on reported findings</text>
 </svg>

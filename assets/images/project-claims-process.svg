@@ -67,6 +67,5 @@
       <rect x="618" y="408" width="70" height="22" rx="11" fill="#ffffff" fill-opacity=".1"/><text x="653" y="423" text-anchor="middle">MoSCoW</text>
       <rect x="694" y="408" width="68" height="22" rx="11" fill="#ffffff" fill-opacity=".1"/><text x="728" y="423" text-anchor="middle">BRD</text>
     </g>
-    <text x="618" y="462" fill="#6f87ab" font-size="9">Illustrative recreation</text>
   </g>
 </svg>
